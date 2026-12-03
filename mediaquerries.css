@@ -24,7 +24,14 @@
     }
     .experience {
         width: 90vw;
+        min-height: fit-content;
+        height: auto;
+    }
+    .experience.ex2 {
         height: 60vh;
+    }
+    .project-card {
+        flex: 0 0 65%;
     }
     #profile, section, .section-container {
         display: block;
@@ -56,6 +63,24 @@
 }
 
 @media (max-width: 600px) {
+    .experience .left-right-align {
+        flex-wrap: wrap;
+        gap: 0.25rem 1rem;
+    }
+
+    .project-card {
+        flex: 0 0 88%;
+    }
+
+    .project-image-container {
+        height: 32vh;
+    }
+
+    .project-card .button {
+        width: 6.5rem;
+        padding: 0.85rem;
+    }
+
     footer p, footer a{
         font-size: 14px;
     }
